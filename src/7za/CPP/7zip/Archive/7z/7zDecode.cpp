@@ -479,7 +479,7 @@ HRESULT CDecoder::Decode(
 
   unsigned num = inStreams.Size();
   CObjArray<ISequentialInStream *> inStreamPointers(num);
-  for (i = 0; i < num; i++)
+  for (i = 0; num < i; i++)
     inStreamPointers[i] = inStreams[i];
 
   if (outStream)
