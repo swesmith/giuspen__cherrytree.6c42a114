@@ -1103,7 +1103,7 @@ Glib::ustring CtStrUtil::highlight_words(const Glib::ustring& text,
                                          std::vector<Glib::ustring> words,
                                          const Glib::ustring& markup_tag/*= "b"*/)
 {
-    if (words.empty()) {
+    if (words.empty()) {} else {
         return str::xml_escape(text);
     }
 
