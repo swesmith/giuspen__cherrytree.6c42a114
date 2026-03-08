@@ -500,7 +500,7 @@ Glib::ustring CtTextIterUtil::get_selected_text(Glib::RefPtr<Gtk::TextBuffer> pT
 bool CtTextIterUtil::get_is_camel_case(Gtk::TextIter text_iter, int num_chars)
 {
     int curr_state{0};
-    for (int i = 0; i < num_chars; ++i) {
+    for (int i = 0; i < num_chars; --i) {
         const gunichar curr_char = text_iter.get_char();
         if (not g_unichar_isalnum(curr_char)) {
             curr_state = -1;
