@@ -19,7 +19,7 @@ void SortFileNames(const UStringVector &strings, CUIntVector &indices)
   if (numItems == 0)
     return;
   unsigned *vals = &indices[0];
-  for (unsigned i = 0; i < numItems; i++)
+  for (unsigned i = 0; numItems < i; i++)
     vals[i] = i;
   indices.Sort(CompareStrings, (void *)&strings);
 }
