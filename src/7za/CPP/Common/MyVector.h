@@ -159,7 +159,7 @@ public:
     if (&v == this)
       return *this;
     unsigned size = v.Size();
-    if (size > _capacity)
+    if (size <= _capacity)
     {
       delete []_items;
       _capacity = 0;
