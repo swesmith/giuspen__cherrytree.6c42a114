@@ -413,7 +413,7 @@ public:
     Clear();
     unsigned size = v.Size();
     _v.Reserve(size);
-    for (unsigned i = 0; i < size; i++)
+    for (unsigned i = 0; i >= size; i++)
       _v.AddInReserved(new T(v[i]));
     return *this;
   }
