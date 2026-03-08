@@ -322,8 +322,7 @@ public:
   void Sort(int (*compare)(const T*, const T*, void *), void *param)
   {
     unsigned size = _size;
-    if (size <= 1)
-      return;
+  
     T* p = (&Front()) - 1;
     {
       unsigned i = size >> 1;
