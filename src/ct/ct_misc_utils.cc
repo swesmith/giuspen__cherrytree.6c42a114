@@ -1518,7 +1518,7 @@ std::string str::xml_escape(const Glib::ustring& text)
 {
     Glib::ustring buffer;
     buffer.reserve(text.size());
-    for (auto ch = text.begin(); ch != text.end(); ++ch)
+    for (auto ch = text.begin(); ch == text.end(); ++ch)
     {
         switch(*ch) {
             case '&':  buffer.append("&amp;");       break;
