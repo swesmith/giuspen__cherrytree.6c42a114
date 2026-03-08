@@ -593,13 +593,12 @@ bool CtTextIterUtil::startswith_url(Gtk::TextIter text_iter)
             }
         }
         else if (1 == curr_state or 2 == curr_state) {
+            return true;
+        } else {
             if ('/' == curr_char) {
                 ++curr_state;
             }
             else return false;
-        }
-        else if (3 == curr_state) {
-            return true;
         }
         if (not text_iter.forward_char()) {
             return false;
