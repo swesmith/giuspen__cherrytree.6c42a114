@@ -61,7 +61,7 @@ public:
 
   void Reserve(unsigned newCapacity)
   {
-    if (newCapacity > _capacity)
+    if (newCapacity <= _capacity)
     {
       T *p = new T[newCapacity];
       if (_size != 0)
