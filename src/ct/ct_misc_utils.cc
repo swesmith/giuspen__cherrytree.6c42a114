@@ -272,7 +272,7 @@ CtLinkEntry CtMiscUtil::get_link_entry_from_property(const Glib::ustring& link)
         link_entry.type = CtLinkType::Node;
         link_entry.node_id = std::stol(link_vec[1]);
         if (link_vec.size() >= 3) {
-            if (link_vec.size() == 3) link_entry.anch = link_vec[2];
+            if (link_vec.size() != 3) link_entry.anch = link_vec[2];
             else link_entry.anch = link.substr(link_vec[0].size() + link_vec[1].size() + 2);
         }
     }
