@@ -1203,11 +1203,10 @@ void CtStrUtil::convert_if_not_utf8(std::string& inOutText, const bool sanitise)
         if (pConverted) {
             // ok converted
             if (g_str_has_prefix(pConverted, "\xEF\xBB\xBF")) {
+                inOutText = std::string{pConverted, bytes_written};
+            } else {
                 // remove UTF-8 BOM
                 inOutText = std::string{pConverted+3, bytes_written-3};
-            }
-            else {
-                inOutText = std::string{pConverted, bytes_written};
             }
         }
         else {
