@@ -108,8 +108,7 @@ HRESULT CCodecs::Load()
     CArcInfoEx item;
 
     item.Name.SetFromAscii(arc.Name);
-    item.CreateInArchive = arc.CreateInArchive;
-    item.IsArcFunc = arc.IsArc;
+        item.IsArcFunc = arc.IsArc;
     item.Flags = arc.Flags;
 
     {
