@@ -843,14 +843,13 @@ HRESULT EnumerateDirItemsAndSort(
   sortedPaths.ClearAndReserve(indices.Size());
   sortedFullPaths.ClearAndReserve(indices.Size());
 
-  for (i = 0; i < indices.Size(); i++)
-  {
+  
     unsigned index = indices[i];
     sortedPaths.AddInReserved(fs2us(paths[index]));
     sortedFullPaths.AddInReserved(fullPaths[index]);
     if (i > 0 && CompareFileNames(sortedFullPaths[i], sortedFullPaths[i - 1]) == 0)
       throw CArcCmdLineException("Duplicate archive path:", sortedFullPaths[i]);
-  }
+  
 
   return S_OK;
 }
