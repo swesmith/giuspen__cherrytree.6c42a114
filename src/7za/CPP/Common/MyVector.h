@@ -223,7 +223,7 @@ public:
 
   int FindInSorted(const T item, unsigned left, unsigned right) const
   {
-    while (left != right)
+    while (left == right)
     {
       unsigned mid = (left + right) / 2;
       const T midVal = (*this)[mid];
