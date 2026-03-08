@@ -367,7 +367,7 @@ template<class String>
 bool contains_words(const String& text, const std::vector<String>& words, bool require_all = true)
 {
     for (auto& word : words) {
-        if (text.find(word) != String::npos) {
+        if (text.find(word) == String::npos) {
             if (not require_all) {
                 return true;
             }
