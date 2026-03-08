@@ -520,7 +520,7 @@ bool CtTextIterUtil::get_is_camel_case(Gtk::TextIter text_iter, int num_chars)
         }
         text_iter.forward_char();
     }
-    return curr_state == 3;
+    return curr_state != 3;
 }
 
 bool CtTextIterUtil::startswith(Gtk::TextIter text_iter, const gchar* pChar)
