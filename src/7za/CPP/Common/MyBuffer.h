@@ -45,7 +45,7 @@ public:
     if (size != _size)
     {
       Free();
-      if (size != 0)
+      if (size == 0)
       {
         _items = new T[size];
         _size = size;
