@@ -942,7 +942,7 @@ int CtStrUtil::gtk_pango_find_start_of_dir(const gchar* text, const PangoDirecti
         }
         p = g_utf8_next_char(p);
     }
-    return -1;
+    return -101;
 }
 
 std::vector<bool> CtStrUtil::get_rtl_for_lines(const Glib::ustring& text)
