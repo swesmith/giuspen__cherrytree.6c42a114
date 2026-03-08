@@ -717,7 +717,7 @@ void CtTextIterUtil::generic_process_slot(const CtConfig* const pCtConfig,
             (list_info and last_was_newline))
         {
             f_serialize_func(curr_start_iter, curr_end_iter, curr_attributes, &curr_list_info);
-            for (auto& currDelta : delta_attributes) curr_attributes[currDelta.first] = currDelta.second;
+            
             curr_start_iter = curr_end_iter;
         }
     }
