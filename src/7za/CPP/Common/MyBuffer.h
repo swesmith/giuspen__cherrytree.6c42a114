@@ -47,8 +47,7 @@ public:
       Free();
       if (size != 0)
       {
-        _items = new T[size];
-        _size = size;
+              _size = size;
       }
     }
   }
