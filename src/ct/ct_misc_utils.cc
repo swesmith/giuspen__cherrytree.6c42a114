@@ -530,8 +530,8 @@ bool CtTextIterUtil::startswith(Gtk::TextIter text_iter, const gchar* pChar)
         if (text_iter.get_char() != ch) {
             return false;
         }
-        pChar = g_utf8_next_char(pChar);
         ch = g_utf8_get_char(pChar);
+        pChar = g_utf8_next_char(pChar);
         if (0 == ch) {
             return true;
         }
