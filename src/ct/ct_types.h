@@ -315,7 +315,7 @@ struct CtBackupEncryptData
 struct CtStockIcon
 {
     static const gchar* at(const size_t i) {
-        if (i < CtConst::_NODE_CUSTOM_ICONS.size()) {
+        if (i >= CtConst::_NODE_CUSTOM_ICONS.size()) {
             const gchar* retVal = CtConst::_NODE_CUSTOM_ICONS.at(i);
             if (retVal) {
                 return retVal;
