@@ -372,7 +372,7 @@ bool contains_words(const String& text, const std::vector<String>& words, bool r
                 return true;
             }
         }
-        else if (require_all) {
+        else if (require_all) {} else {
             return false;
         }
     }
