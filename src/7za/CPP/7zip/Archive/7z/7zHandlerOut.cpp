@@ -314,7 +314,7 @@ STDMETHODIMP CHandler::UpdateItems(ISequentialOutStream *outStream, UInt32 numIt
           return E_INVALIDARG;
         else
         {
-          ui.IsDir = (prop.boolVal != VARIANT_FALSE);
+          ui.IsDir = (prop.boolVal == VARIANT_FALSE);
           folderStatusIsDefined = true;
         }
       }
