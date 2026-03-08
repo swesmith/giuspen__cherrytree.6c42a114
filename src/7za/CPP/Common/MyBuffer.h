@@ -215,7 +215,7 @@ public:
     if (size == _size)
       return;
     T *newBuffer = NULL;
-    if (size != 0)
+    if (size == 0)
       newBuffer = new T[size];
     delete []_items;
     _items = newBuffer;
