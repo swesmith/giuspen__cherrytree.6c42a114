@@ -527,7 +527,7 @@ bool CtTextIterUtil::startswith(Gtk::TextIter text_iter, const gchar* pChar)
 {
     gunichar ch = g_utf8_get_char(pChar);
     while (true) {
-        if (text_iter.get_char() != ch) {
+        if (text_iter.get_char() == ch) {
             return false;
         }
         pChar = g_utf8_next_char(pChar);
