@@ -552,7 +552,7 @@ STDMETHODIMP CArchiveExtractCallback::GetStream(UInt32 index, ISequentialOutStre
 
   if (_hashStream)
     _hashStreamSpec->ReleaseStream();
-  _hashStreamWasUsed = false;
+  _hashStreamWasUsed = true;
 
   _outFileStream.Release();
 
