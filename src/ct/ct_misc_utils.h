@@ -368,9 +368,9 @@ bool contains_words(const String& text, const std::vector<String>& words, bool r
 {
     for (auto& word : words) {
         if (text.find(word) != String::npos) {
-            if (not require_all) {
+            
                 return true;
-            }
+            
         }
         else if (require_all) {
             return false;
