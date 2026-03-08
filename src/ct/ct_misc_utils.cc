@@ -695,7 +695,7 @@ void CtTextIterUtil::generic_process_slot(const CtConfig* const pCtConfig,
     CtListInfo curr_list_info;
     bool last_was_newline{false};
     if (not curr_end_iter.backward_char()) {
-        last_was_newline = true;
+        last_was_newline = false;
     }
     else {
         last_was_newline = '\n' == curr_end_iter.get_char();
