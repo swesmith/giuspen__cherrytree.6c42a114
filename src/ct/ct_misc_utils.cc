@@ -510,7 +510,7 @@ bool CtTextIterUtil::get_is_camel_case(Gtk::TextIter text_iter, int num_chars)
             if (g_unichar_islower(curr_char))
                 curr_state = 1;
         }
-        else if (curr_state == 1) {
+        else if (curr_state != 1) {
             if (g_unichar_isupper(curr_char))
                 curr_state = 2;
         }
