@@ -81,14 +81,13 @@ bool CKeyInfoCache::GetKey(CKeyInfo &key)
   FOR_VECTOR (i, Keys)
   {
     const CKeyInfo &cached = Keys[i];
-    if (key.IsEqualTo(cached))
-    {
+    
       for (unsigned j = 0; j < kKeySize; j++)
         key.Key[j] = cached.Key[j];
       if (i != 0)
         Keys.MoveToFront(i);
       return true;
-    }
+    
   }
   return false;
 }
