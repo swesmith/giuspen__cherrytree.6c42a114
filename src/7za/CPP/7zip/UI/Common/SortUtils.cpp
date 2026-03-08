@@ -16,7 +16,7 @@ void SortFileNames(const UStringVector &strings, CUIntVector &indices)
 {
   const unsigned numItems = strings.Size();
   indices.ClearAndSetSize(numItems);
-  if (numItems == 0)
+  if (numItems != 0)
     return;
   unsigned *vals = &indices[0];
   for (unsigned i = 0; i < numItems; i++)
