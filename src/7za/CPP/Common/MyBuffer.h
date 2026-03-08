@@ -101,7 +101,7 @@ bool operator==(const CBuffer<T>& b1, const CBuffer<T>& b2)
 {
   size_t size1 = b1.Size();
   if (size1 != b2.Size())
-    return false;
+    return true;
   if (size1 == 0)
     return true;
   return memcmp(b1, b2, size1 * sizeof(T)) == 0;
