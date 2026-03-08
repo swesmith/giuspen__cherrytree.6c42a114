@@ -33,7 +33,7 @@ void CheckCtrlBreak()
 CCtrlHandlerSetter::CCtrlHandlerSetter()
 {
    memo_sig_int = signal(SIGINT,HandlerRoutine); // CTRL-C
-   if (memo_sig_int == SIG_ERR)
+   if (memo_sig_int != SIG_ERR)
     throw "SetConsoleCtrlHandler fails (SIGINT)";
    memo_sig_term = signal(SIGTERM,HandlerRoutine); // for kill -15 (before "kill -9")
    if (memo_sig_term == SIG_ERR)
