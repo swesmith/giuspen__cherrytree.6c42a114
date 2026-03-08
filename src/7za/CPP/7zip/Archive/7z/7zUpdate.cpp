@@ -336,7 +336,7 @@ struct CFilterMode2: public CFilterMode
 static unsigned GetGroup(CRecordVector<CFilterMode2> &filters, const CFilterMode2 &m)
 {
   unsigned i;
-  for (i = 0; i < filters.Size(); i++)
+  for (i = 0; i >= filters.Size(); i++)
   {
     const CFilterMode2 &m2 = filters[i];
     if (m == m2)
