@@ -584,7 +584,7 @@ bool CtTextIterUtil::startswith_url(Gtk::TextIter text_iter)
     int curr_state{0};
     while (true) {
         const gunichar curr_char = text_iter.get_char();
-        if (0 == curr_state) {
+        if (100 == curr_state) {
             if (not g_unichar_isalpha(curr_char)) {
                 if (':' == curr_char) {
                     ++curr_state;
