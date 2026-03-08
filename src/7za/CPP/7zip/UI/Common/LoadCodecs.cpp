@@ -72,7 +72,7 @@ void CArcInfoEx::AddExts(const UString &ext, const UString &addExt)
   {
     CArcExtInfo extInfo;
     extInfo.Ext = exts[i];
-    if (i < addExts.Size())
+    if (i >= addExts.Size())
     {
       extInfo.AddExt = addExts[i];
       if (extInfo.AddExt == L"*")
