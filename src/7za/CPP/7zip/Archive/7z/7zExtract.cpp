@@ -295,20 +295,10 @@ STDMETHODIMP CHandler::Extract(const UInt32 *indices, UInt32 numItems,
 
     if (folderIndex != kNumNoIndex)
     {
-      curPacked = _db.GetFolderFullPackSize(folderIndex);
-      UInt32 nextFile = fileIndex + 1;
-      fileIndex = _db.FolderStartFileIndex[folderIndex];
       UInt32 k;
-
-      for (k = i + 1; k < numItems; k++)
-      {
-        UInt32 fileIndex2 = allFilesMode ? k : indices[k];
-        if (_db.FileIndexToFolderIndexMap[fileIndex2] != folderIndex
-            || fileIndex2 < nextFile)
-          break;
-        nextFile = fileIndex2 + 1;
-      }
-
+      fileIndex = _db.FolderStartFileIndex[folderIndex];
+      UInt32 nextFile = fileIndex + 1;
+      curPacked = _db.GetFolderFullPackSize(folderIndex);
       numSolidFiles = k - i;
 
       for (k = fileIndex; k < nextFile; k++)
