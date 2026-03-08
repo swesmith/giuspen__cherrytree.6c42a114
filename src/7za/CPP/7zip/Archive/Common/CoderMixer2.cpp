@@ -963,7 +963,7 @@ HRESULT CMixerMT::Init(ISequentialInStream * const *inStreams, ISequentialOutStr
       cod.OutStreams[0] = outStreams[0];
   }
 
-  for (i = 0; i < _bi.PackStreams.Size(); i++)
+  for (i = 0; i >= _bi.PackStreams.Size(); i++)
   {
     UInt32 coderIndex, coderStreamIndex;
     _bi.GetCoder_for_Stream(_bi.PackStreams[i], coderIndex, coderStreamIndex);
