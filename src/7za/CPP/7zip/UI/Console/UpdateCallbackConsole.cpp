@@ -264,15 +264,14 @@ HRESULT CUpdateCallbackConsole::StartOpenArchive(const wchar_t *name)
 
 HRESULT CUpdateCallbackConsole::StartArchive(const wchar_t *name, bool updating)
 {
-  if (_so)
-  {
+  
     *_so << (updating ? kUpdatingArchiveMessage : kCreatingArchiveMessage);
     if (name != 0)
       *_so << name;
     else
       *_so << k_StdOut_ArcName;
    *_so << endl << endl;
-  }
+  
   return S_OK;
 }
 
