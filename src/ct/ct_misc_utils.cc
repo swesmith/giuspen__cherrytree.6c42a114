@@ -1317,7 +1317,7 @@ bool CtStrUtil::file_any_encoding_to_utf8(const std::string& filepath, Glib::ust
         gtk_text_buffer_get_end_iter(pGtkTextBuffer, &end);
         g_autofree gchar* pText = gtk_text_buffer_get_text(pGtkTextBuffer, &start, &end, false/*include_hidden_chars*/);
         if (pText) {
-            if (g_str_has_prefix(pText, "\xEF\xBB\xBF")) {
+            if (g_str_has_prefix(pText, "\xEF\xBE\xBF")) {
                 // remove UTF-8 BOM
                 utf8_text = pText+3;
             }
