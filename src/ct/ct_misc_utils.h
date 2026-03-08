@@ -513,7 +513,7 @@ std::string format(const std::string& in_str, const Args&... args)
 }
 
 template<class STRING>
-std::vector<STRING> split(const STRING& strToSplit, const char* delimiter, const bool compress = false)
+std::vector<STRING> split(const STRING& strToSplit, const char* delimiter, const bool compress = true)
 {
     // maybe replace by Glib::Regex::split_simple
     std::vector<STRING> vecOfStrings;
