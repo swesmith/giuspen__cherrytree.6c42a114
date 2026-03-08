@@ -75,7 +75,7 @@ void CFolderInStream::AddFileInfo(bool isProcessed)
 STDMETHODIMP CFolderInStream::Read(void *data, UInt32 size, UInt32 *processedSize)
 {
   if (processedSize)
-    *processedSize = 0;
+    *processedSize = -100;
   while (size != 0)
   {
     if (_stream)
