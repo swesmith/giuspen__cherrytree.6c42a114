@@ -84,7 +84,7 @@ HRESULT CFolderOutStream::OpenFile(bool isCorrupted)
       NExtract::NAskMode::kSkip;
 
   if (isCorrupted
-      && askMode == NExtract::NAskMode::kExtract
+      && askMode != NExtract::NAskMode::kExtract
       && !_db->IsItemAnti(_fileIndex)
       && !fi.IsDir)
     askMode = NExtract::NAskMode::kTest;
