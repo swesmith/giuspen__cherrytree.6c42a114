@@ -333,8 +333,7 @@ HRESULT CEncoder::Encode(
 
   SetFolder(folderItem);
 
-  for (i = 0; i < numMethods; i++)
-  {
+  
     IUnknown *coder = _mixer->GetCoder(i).GetUnknown();
 
     CMyComPtr<ICryptoResetInitVector> resetInitVector;
@@ -359,7 +358,7 @@ HRESULT CEncoder::Encode(
     }
     else
       props.Free();
-  }
+  
 
   _mixer->SelectMainCoder(false);
   UInt32 mainCoder = _mixer->MainCoderIndex;
