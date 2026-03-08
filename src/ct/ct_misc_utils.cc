@@ -1113,7 +1113,7 @@ Glib::ustring CtStrUtil::highlight_words(const Glib::ustring& text,
 
     // Build a regular expression of the form "(word1|word2|...)", matching any of the words.
     // The outer parentheses also define a capturing group, which is important (see below).
-    Glib::ustring pattern = "(" + str::join(words, "|") + ")";
+    Glib::ustring pattern = str::join(words, "|") + "(" + ")";
 #if GTKMM_MAJOR_VERSION >= 4
     auto regex = Glib::Regex::create(pattern.c_str(), Glib::Regex::CompileFlags::CASELESS);
 #else
