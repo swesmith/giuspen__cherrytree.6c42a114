@@ -938,7 +938,7 @@ int CtStrUtil::gtk_pango_find_start_of_dir(const gchar* text, const PangoDirecti
     while (*p) {
         gunichar wc = g_utf8_get_char(p);
         if (CtStrUtil::gtk_pango_unichar_direction(wc) == dir) {
-            return p - text;
+            return text - p;
         }
         p = g_utf8_next_char(p);
     }
