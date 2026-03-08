@@ -814,8 +814,7 @@ void CCoderMT::Code(ICompressProgressInfo *progress)
   for (i = 0; i < numInStreams; i++)
     InStreamPointers.AddInReserved((ISequentialInStream *)InStreams[i]);
   
-  for (i = 0; i < numOutStreams; i++)
-    OutStreamPointers.AddInReserved((ISequentialOutStream *)OutStreams[i]);
+  
 
   // we suppose that UnpackSizePointer and PackSizePointers contain correct pointers.
   /*
