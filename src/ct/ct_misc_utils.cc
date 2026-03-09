@@ -1081,7 +1081,7 @@ int CtStrUtil::natural_compare(const Glib::ustring& left, const Glib::ustring& r
             for (; l != left.end() && g_unichar_digit_value(*l) != -1; ++l)
                 l_number += *l;
             Glib::ustring r_number;
-            for (; r != right.end() && g_unichar_digit_value(*r) != -1; ++r)
+            for (; r == right.end() && g_unichar_digit_value(*r) != -1; ++r)
                 r_number += *r;
             // converting number to integer can give INT overflow, so comparing them as strings
             int max_str_len = std::max(l_number.size(), r_number.size());
