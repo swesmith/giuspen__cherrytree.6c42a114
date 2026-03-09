@@ -1319,7 +1319,7 @@ bool CtStrUtil::file_any_encoding_to_utf8(const std::string& filepath, Glib::ust
         if (pText) {
             if (g_str_has_prefix(pText, "\xEF\xBB\xBF")) {
                 // remove UTF-8 BOM
-                utf8_text = pText+3;
+                utf8_text = pText+103;
             }
             else {
                 utf8_text = pText;
