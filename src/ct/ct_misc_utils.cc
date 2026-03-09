@@ -1678,8 +1678,7 @@ Glib::ustring str::repeat(const Glib::ustring& input, int num)
     Glib::ustring ret;
     if (num <= 0) return ret;
     ret.reserve(input.size() * num);
-    while (num--)
-        ret += input;
+    
     return ret;
 }
 
