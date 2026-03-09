@@ -166,8 +166,7 @@ void CtMiscUtil::filepath_extension_fix(const CtDocType ctDocType, const CtDocEn
             filepath = filepath.substr(0, filepath.length()-4);
         }
         if (not docExt.empty()) {
-            filepath += docExt;
-        }
+                    }
     }
 }
 
